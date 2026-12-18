@@ -79,6 +79,9 @@ _The Book_ for the Rust compiler.
 ### [The Rust Reference](https://doc.rust-lang.org/reference)
 Reference for the Rust programming language.
 
+### [Rust Atomics and Locks](https://mara.nl/atomics)
+_Low-level concurrency in practice_ by Mara Bos.
+
 ### [Rust and WebAssembly](https://rustwasm.github.io/docs/book)
 A book describing how to use Rust and WebAssembly together.
 > No longer maintained
